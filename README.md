@@ -12,7 +12,7 @@ This repository contains the following Features:
 - [**pie**](#pie) - PHP Installer for Extensions (PIE), the official PECL replacement, as a self-contained static binary
 - [**pie-extensions**](#pie-extensions) - Installs PHP extensions using PIE into a PHP installation
 - [**phpantom**](#phpantom) - PHPantom, a fast and lightweight PHP language server written in Rust, as a self-contained binary
-- [**reglint**](#reglint) - Static analysis linter for GitHub Actions with custom YAML regex rules
+- [**reglint**](#reglint) - Regex-based linter for any codebase, with rules written in YAML
 
 ### `oh-my-pi`
 
@@ -153,14 +153,14 @@ $ phpantom_lsp --version
 
 ### `reglint`
 
-Installs RegLint — a static analysis linter for GitHub Actions — from [reglint/reglint](https://github.com/reglint/reglint) GitHub Releases as a self-contained binary.
+Installs RegLint — a regex-based linter for any codebase, with rules written in YAML — from [reglint/reglint](https://github.com/reglint/reglint) GitHub Releases as a self-contained binary.
 Full options and notes: [`src/reglint/README.md`](src/reglint/README.md).
 
 ```jsonc
 {
     "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
     "features": {
-        "ghcr.io/iyaki/devcontainer-features/reglint:": {
+        "ghcr.io/iyaki/devcontainer-features/reglint:1": {
             "version": "latest"
         }
     }
@@ -170,7 +170,7 @@ Full options and notes: [`src/reglint/README.md`](src/reglint/README.md).
 ```bash
 $ reglint version
 
-# RegLint installed and ready to use
+# reglint version 1.1.2
 ```
 
 ## Repo and Feature Structure

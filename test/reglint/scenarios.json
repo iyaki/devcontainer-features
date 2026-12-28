@@ -9,7 +9,7 @@
         "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
         "features": {
             "reglint": {
-                "version": "v1.1.2"
+                "version": "v1.1.1"
             }
         }
     }
