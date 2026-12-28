@@ -1,0 +1,16 @@
+{
+    "default": {
+        "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+        "features": {
+            "reglint": {}
+        }
+    },
+    "version_pinned": {
+        "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+        "features": {
+            "reglint": {
+                "version": "v1.1.1"
+            }
+        }
+    }
+}

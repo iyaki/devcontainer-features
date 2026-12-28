@@ -1,0 +1,15 @@
+{
+    "name": "RegLint",
+    "id": "reglint",
+    "version": "1.0.0",
+    "description": "Installs RegLint, a regex-based linter for any codebase with rules written in YAML, from the reglint/reglint GitHub Releases as a self-contained binary.",
+    "documentationURL": "https://github.com/iyaki/devcontainer-features/tree/main/src/reglint",
+    "keywords": ["linter", "github-actions", "static-analysis", "yaml", "regex", "ci"],
+    "options": {
+        "version": {
+            "type": "string",
+            "default": "latest",
+            "description": "RegLint release version to install (for example: v1.1.2 or 1.1.2). Use 'latest' for the newest release."
+        }
+    }
+}
