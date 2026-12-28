@@ -23,6 +23,7 @@ jobs:
           - pie
           - phpantom
           - enchiridion
+          - reglint
         baseImage:
           - debian:latest
           - ubuntu:latest
@@ -49,6 +50,7 @@ jobs:
           - pie-extensions
           - phpantom
           - enchiridion
+          - reglint
     env:
       # The enchiridion feature downloads from the private
       # iyaki/enchiridion releases; scenarios read it via localEnv.
