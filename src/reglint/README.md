@@ -1,3 +1,4 @@
+
 # RegLint (reglint)
 
 Installs RegLint, a regex-based linter for any codebase with rules written in YAML, from the reglint/reglint GitHub Releases as a self-contained binary.
